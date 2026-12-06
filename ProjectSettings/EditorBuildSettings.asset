@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Start.unity
+    guid: 1c2b2a3b0c74d0b4b918d6d9909694f6
+  - enabled: 1
+    path: Assets/Scenes/intro1.unity
+    guid: 9d326e86b94530944b30404d84afabcd
+  - enabled: 1
+    path: Assets/Scenes/Setting.unity
+    guid: 6c39de1c4f273514d9b43ec85e2848f0
+  - enabled: 1
+    path: Assets/Scenes/intro2.unity
+    guid: 7f009d11bc16df4458f575bb6b14be41
+  - enabled: 1
+    path: Assets/Scenes/intro3.unity
+    guid: 6c5bee51c732a5847b83adb982c215b9
+  - enabled: 1
+    path: Assets/Scenes/intro4.unity
+    guid: 6187b906ad45731478a81f86e98c5fea
+  - enabled: 1
+    path: Assets/Scenes/intro5.unity
+    guid: ad8fa786650fad84d8ce1e0e5aab57c1
+  - enabled: 1
+    path: Assets/Scenes/story.unity
+    guid: 0ccc4e8ff3a34a247b112a98c7b71bb7
+  - enabled: 1
+    path: Assets/Scenes/Map.unity
+    guid: 591dc0d0663cb9c40affffeb4a1f6cdb
+  - enabled: 1
+    path: Assets/Scenes/Torii.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/Torii2.unity
+    guid: a9e6a54d2da4f69429e322cbe4596718
+  - enabled: 1
+    path: Assets/Scenes/Torii3.unity
+    guid: c56afe47127480a4295c2cca2cac8b89
+  - enabled: 1
+    path: Assets/Scenes/Torii-stamp.unity
+    guid: 0d2f348439338684a825acd193300826
+  - enabled: 1
+    path: Assets/Scenes/Torii-index.unity
+    guid: dc42d55c010019c4c9edc66f89732aef
+  - enabled: 1
+    path: Assets/Scenes/Map1.unity
+    guid: 9e117e23d95a0d04fb7c0c47436cea4d
+  - enabled: 1
+    path: Assets/Scenes/Sando.unity
+    guid: 165445ccfc208c34899d4aed1266bd60
+  - enabled: 1
+    path: Assets/Scenes/sando-story.unity
+    guid: 14396a5af4dfe54489bc8ace88abfcf1
+  - enabled: 1
+    path: Assets/Scenes/Sando-stamp.unity
+    guid: fac15dd79624abd4ba82ac39fe8307be
+  - enabled: 1
+    path: Assets/Scenes/Sando-index.unity
+    guid: a69d2071efe04e1428b600a98dcd837e
+  - enabled: 1
+    path: Assets/Scenes/Map2.unity
+    guid: 2cd5a616b02148b4580271e3d07bb2c8
+  - enabled: 1
+    path: Assets/Scenes/koma-story.unity
+    guid: 346f5c2a7a782f347bd0543e2c397cdf
+  - enabled: 1
+    path: Assets/Scenes/komainu.unity
+    guid: 2782372c6722e6f479dd74ddc560b691
+  - enabled: 1
+    path: Assets/Scenes/Koma-stamp.unity
+    guid: 1f8b6af760f11b043baf0cecd2213a10
+  - enabled: 1
+    path: Assets/Scenes/Koma-index.unity
+    guid: 09f61f9d02c2a1c49a1190febf0cbc81
+  - enabled: 1
+    path: Assets/Scenes/Map3.unity
+    guid: 0aeac2175004aec46a2a28c9d02adb32
+  - enabled: 1
+    path: Assets/Scenes/temizu.unity
+    guid: e8d9c119fd51c014c88f3edeb1049291
+  - enabled: 1
+    path: Assets/Scenes/temizu2.unity
+    guid: 93db67e30fb13074cae612c86dac096a
+  - enabled: 1
+    path: Assets/Scenes/temizu3.unity
+    guid: 2befb1eeec33d9145b848fd77991ddde
+  - enabled: 1
+    path: Assets/Scenes/temizu4.unity
+    guid: 6199f74d39a72114d8b73d70928fef8d
+  - enabled: 1
+    path: Assets/Scenes/temizu5.unity
+    guid: 5dd59108616fc424a8128bdf8dd1bf82
+  - enabled: 1
+    path: Assets/Scenes/temizu6.unity
+    guid: ea5e41252465ec14da75ea5a55890f83
+  - enabled: 1
+    path: Assets/Scenes/temizu-stamp.unity
+    guid: 685c189d6a4431f4abeaa8129516c219
+  - enabled: 1
+    path: Assets/Scenes/temizu-index.unity
+    guid: 9769cd60dd9422b498ffbe35ddaa85bd
+  - enabled: 1
+    path: Assets/Scenes/Map4.unity
+    guid: a6cc2713cda75084e81671fd5e57cee9
+  - enabled: 1
+    path: Assets/Scenes/sankei.unity
+    guid: b7827fa1e9bef1a428c7f5ca66eeda38
+  - enabled: 1
+    path: Assets/Scenes/sankei2.unity
+    guid: c16a421b54c420149874f6ab9ee234e5
+  - enabled: 1
+    path: Assets/Scenes/sankei3.unity
+    guid: 5e7fa8395a3664f43b7896a473dc329e
+  - enabled: 1
+    path: Assets/Scenes/sankei4.unity
+    guid: 69817cc7509d1274dadc1e830c15fca5
+  - enabled: 1
+    path: Assets/Scenes/sankei-stamp.unity
+    guid: 6522094fa0d893a428a8d53d59014f3f
+  - enabled: 1
+    path: Assets/Scenes/sankei-index.unity
+    guid: fb03c42a969d0eb4894eefd6ef2245c6
+  - enabled: 1
+    path: Assets/Scenes/miko-story.unity
+    guid: abeb0ac3b0e58234ab7ea95f345e9505
+  m_configObjects: {}

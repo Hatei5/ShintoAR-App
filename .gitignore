@@ -1,0 +1,56 @@
+# ===== Unity が自動生成するフォルダ（GitHubに不要） =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/QCAR/
+*_BurstDebugInformation_DoNotShip/
+/Assets/Plugins/Editor/JetBrains*
+
+# ===== ビルド成果物（APKは1つ約500MBあるので除外） =====
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# ===== IDE・OS関連 =====
+.vs/
+.idea/
+.gradle/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-buildid.txt
+Thumbs.db
+.DS_Store
+
+# ===== GitHubの1ファイル100MB制限を超える素材 =====
+/Assets/GrassUV01.png
+/Assets/GrassUV01.png.meta
+
+# ===== 秘密情報（Vuforiaライセンスキーを含むので公開しない） =====
+/Assets/Resources/VuforiaConfiguration.asset
+/Assets/Resources/VuforiaConfiguration.asset.meta
+
+# ===== Vuforiaのパッケージ本体（133MB・公式から再取得できるため除外） =====
+/Packages/*.tgz
