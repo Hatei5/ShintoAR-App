@@ -5,6 +5,9 @@
 > 明治神宮を舞台に、神社の参拝作法と神道文化を AR で楽しく学べるスタンプラリー型アプリ
 > An AR stamp-rally app that teaches shrine etiquette and Shinto culture at Meiji Shrine, Tokyo.
 
+### ▶ デモ動画 / Demo video
+[![Shinto AR demo](https://img.youtube.com/vi/uRfCRHwdSEA/hqdefault.jpg)](https://youtu.be/uRfCRHwdSEA)
+
 📝 制作記録 / Process blog: [Major Project](https://honokadesign.blogspot.com/2024/09/major-project.html)
 
 <!-- スクリーンショット / Screenshots -->
