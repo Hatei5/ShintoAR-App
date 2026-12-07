@@ -5,8 +5,7 @@
 > 明治神宮を舞台に、神社の参拝作法と神道文化を AR で楽しく学べるスタンプラリー型アプリ
 > An AR stamp-rally app that teaches shrine etiquette and Shinto culture at Meiji Shrine, Tokyo.
 
-<!-- デモ動画 / Demo video -->
-<!-- [![Demo](docs/thumbnail.png)](https://youtu.be/XXXX) -->
+📝 制作記録 / Process blog: [Major Project](https://honokadesign.blogspot.com/2024/09/major-project.html)
 
 <!-- スクリーンショット / Screenshots -->
 <!-- ![Map](docs/map.png) ![AR](docs/ar.png) ![Stamp](docs/stamp.png) -->
@@ -32,6 +31,14 @@
 | 💧 手水舎（Temizu） | 手と口を清める正しい手順 |
 | 🦁 狛犬（Komainu） | 狛犬の役割と由来 |
 | 🙏 参拝（Sankei）・ご祈祷（Gokito） | 二礼二拍手一礼の作法、ご祈祷について |
+
+### 制作プロセス（15週間）
+1. **リサーチ**：Google レビュー・TripAdvisor の神社の口コミを分析し、外国人観光客がつまずくポイントを整理。似たアプリ3つを比較分析
+2. **UX 設計**：アプリがある場合／ない場合のユーザージャーニーを比較し、課題を特定。フローチャート・情報設計（IA）を作成
+3. **UI 設計**：ワイヤーフレーム・ムードボード → デザインシステムを作成し、画面全体のトーンを統一
+4. **フィードバックで進化**：先生の助言から「スポットごとに物語を見せ、スタンプを集める」スタンプラリー形式に発展
+5. **技術検証**：ARCore Geospatial（位置情報AR）も試したうえで、安定して動く Vuforia の画像認識 AR を採用
+6. **実装**：3Dキャラクターのアニメーションは AI ツール（Unity Muse）を活用。3D を正しくカメラの前に表示できるまで **66回以上テスト**
 
 ### デザインの工夫
 - **キャラクターが案内役**：巫女や着物の女の子の3Dモデルが話しかけ、文字が1文字ずつ表示される会話演出で「読まされる」感覚をなくした
@@ -62,8 +69,8 @@
 
 ### 開発情報
 - 制作：Hono（企画・UI/UXデザイン・開発）
-- Taylor's University（マレーシア）Creative Media Design 卒業制作
-- 開発時期：2024〜2025年
+- Taylor's University（マレーシア）Bachelor of Design (Hons) in Creative Media — Major Project
+- 開発時期：2024年9月〜12月
 
 ---
 
@@ -86,6 +93,14 @@ Signboards rarely get read. So I designed an experience where **a shrine-maiden 
 | 💧 Temizu (purification) | The correct steps to cleanse hands and mouth |
 | 🦁 Komainu (guardian dogs) | Their role and origin |
 | 🙏 Sankei & Gokito (prayer) | "Bow twice, clap twice, bow once", and formal prayers |
+
+### Process (15 weeks)
+1. **Research** — analysed shrine reviews on Google and TripAdvisor to find where international visitors struggle; compared three similar apps
+2. **UX** — mapped the user journey with vs. without the app, then built a flow chart and information architecture
+3. **UI** — wireframes and mood board → a design system to keep every screen consistent
+4. **Iterating on feedback** — tutor feedback turned the idea into a stamp rally with a story at each spot
+5. **Tech exploration** — tried ARCore Geospatial (location-based AR), then chose Vuforia image-target AR for reliability
+6. **Build** — animated 3D characters with an AI tool (Unity Muse); tested **66+ times** until the 3D content appeared correctly in front of the camera
 
 ### Design decisions
 - **A character as your guide** — 3D characters talk to you, with typewriter-style dialogue so it never feels like reading a sign
@@ -115,5 +130,5 @@ Signboards rarely get read. So I designed an experience where **a shrine-maiden 
 
 ### Info
 - By Hono (concept, UI/UX design, development)
-- Final-year project, Creative Media Design, Taylor's University (Malaysia)
-- 2024–2025
+- Major Project, Bachelor of Design (Hons) in Creative Media, Taylor's University (Malaysia)
+- September–December 2024
